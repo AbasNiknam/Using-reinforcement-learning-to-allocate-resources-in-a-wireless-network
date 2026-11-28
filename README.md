@@ -6,6 +6,10 @@ Project Overview
 
 The simulation models a resource management system involving two classes of primary users (PU1 and PU2) and secondary users (SU). A Q-Learning-based decision-making framework is used to manage incoming requests, resource availability, and allocation decisions.
 
+Simulation Results
+
+![Simulation Profit Across Cases](wireless_simulation_profit.png)
+
 Key Features
 
 - Event-driven simulation of user arrivals and service completions
